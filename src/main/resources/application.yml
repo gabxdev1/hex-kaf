@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: hexagonal
+  threads:
+    virtual:
+      enabled: true
+  mongodb:
+    uri: mongodb://localhost:27017/hexagonal
+
+
+server:
+  port: 8080
+
+brasil-api:
+  base-url: https://brasilapi.com.br/api/cep/v2
+  connect-timeout-ms: 1000
+  response-timeout-ms: 1800
+
